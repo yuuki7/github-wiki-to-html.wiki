@@ -6,7 +6,7 @@
 | [[Timeline of yuuki]] | | | | | [[yuuki's timeline]] | |
 | [[神様という概念]] | 雨 | 2026-01-16T11:59:08Z | 2026-01-16T11:59:08Z | ja | | |
 | [[堕落天‐4]] | yuuki | 2025-12-11T04:50:48Z | 2025-12-11T04:50:48Z | en | | |
-| [[Wikinder Japan]] | yuuki | 2025-10-14T23:52:54Z | 2026-02-10T06:57:02Z | de | | |
+| [[Wikinder Japan]] | yuuki | 2025-10-14T23:52:54Z | 2026-02-10T06:57:02Z | de | | unlisted |
 | [[LilyPond sheet music]] | yuuki | 2025-09-10T06:47:41Z | 2026-01-30T21:04:37Z | en | | |
 | [[Music notation on computers]] | | | | | [[LilyPond sheet music]] | |
 | [[Next prime after 11 is 1111111111111111111]] | yuuki | 2025-09-05T22:44:40Z | 2026-08-25T12:32:23Z | en | | |
@@ -31,7 +31,7 @@
 | [[Math of blocks]] | | | | | [[Bear arithmetic]] | |
 | [[Mathematics of blocks]] | | | | | [[Bear arithmetic]] | |
 | [[人格形成]] | 雨 | 2025-03-04T13:26:31Z | 2025-03-04T13:26:31Z | ja | | |
-| [[Wikinder]] | yuuki | 2025-01-20T18:38:31Z | 2026-01-30T22:06:10Z | en | | |
+| [[Wikinder]] | yuuki | 2025-01-20T18:38:31Z | 2026-01-30T22:06:10Z | en | | unlisted |
 | [[yuuki]] | yuuki | 2025-01-18T22:16:52Z | 2026-10-26T19:53:59Z | en | | |
 | [[LICENSE]] | yuuki | 2025-01-17T16:28:44Z | 2026-06-30T08:06:02Z | en | | unpublished |
 | [[bear]] | yuuki | 2025-01-17T14:44:56Z | 2026-07-04T17:12:20Z | en | | |
