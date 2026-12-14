@@ -11,6 +11,7 @@
 | [[Music notation on computers]] | | | | | [[LilyPond sheet music]] | |
 | [[Next prime after 11 is 1111111111111111111]] | yuuki | 2025-09-05T22:44:40Z | 2026-08-25T12:32:23Z | en | | |
 | [[Are 111, 1111, and 11111 prime?]] | | | | | [[Next prime after 11 is 1111111111111111111]] | |
+| [[README]] | yuuki | 2025-08-03T08:56:01Z | 2025-08-03T08:56:01Z | en | | unpublished |
 | [[Proofs of ultimate math formulas]] | yuuki | 2025-06-15T08:04:38Z | 2026-09-24T01:39:33Z | en | | |
 | [[Math formulas Proofs]] | | | | | [[Proofs of ultimate math formulas]] | |
 | [[Math formulas proofs]] | | | | | [[Proofs of ultimate math formulas]] | |
@@ -32,4 +33,5 @@
 | [[人格形成]] | 雨 | 2025-03-04T13:26:31Z | 2025-03-04T13:26:31Z | ja | | |
 | [[Wikinder]] | yuuki | 2025-01-20T18:38:31Z | 2026-01-30T22:06:10Z | en | | |
 | [[yuuki]] | yuuki | 2025-01-18T22:16:52Z | 2026-10-26T19:53:59Z | en | | |
+| [[LICENSE]] | yuuki | 2025-01-17T16:28:44Z | 2026-06-30T08:06:02Z | en | | unpublished |
 | [[bear]] | yuuki | 2025-01-17T14:44:56Z | 2026-07-04T17:12:20Z | en | | |
